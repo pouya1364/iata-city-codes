@@ -4063,7 +4063,7 @@ export const airports: Airport[] = [
   },
   {
     "iata": "BFM",
-    "name": "Mobile Downtown Airport",
+    "name": "Mobile International Airport",
     "cityCode": "MOB",
     "countryCode": "US"
   },
@@ -16983,7 +16983,7 @@ export const airports: Airport[] = [
   },
   {
     "iata": "GUF",
-    "name": "Edwards",
+    "name": "Gulf Shores International Airport",
     "cityCode": "GUF",
     "countryCode": "US"
   },
