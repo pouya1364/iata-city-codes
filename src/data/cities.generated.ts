@@ -21592,7 +21592,7 @@ export const cities: StoredCity[] = [
   },
   {
     "code": "GUF",
-    "name": "Edwards",
+    "name": "Gulf Shores International Airport",
     "countryCode": "US",
     "airportCodes": [
       "GUF"
@@ -38379,7 +38379,7 @@ export const cities: StoredCity[] = [
   },
   {
     "code": "MOB",
-    "name": "Mobile Downtown Airport",
+    "name": "Mobile International Airport",
     "countryCode": "US",
     "airportCodes": [
       "BFM",
